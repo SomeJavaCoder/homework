@@ -1,0 +1,192 @@
+.main-article-title {
+    margin-bottom: 40px;
+    font-weight: 600;
+    font-size: 48px;
+    font-family: 'Oswald';
+    line-height: 115%;
+    text-transform: uppercase;
+    max-width: 716px;
+    color: #2c332f;;
+}
+
+.text-undertitle {
+    margin-bottom: 20px;
+    color: #535755;
+}
+
+.text-undertitle-2 {
+    margin-bottom: 80px;
+    color: #535755;
+}
+
+.article-title-group-training {
+    margin-top: 80px;
+    margin-bottom: 40px;
+    font-weight: 600;
+    font-size: 36px;
+    font-family: "Oswald";
+    line-height: 115%;
+    text-transform: uppercase;
+    color: #2c332f;
+}
+
+.list {
+    padding: 16px;
+    margin: 0;
+}
+
+.list-item::marker {
+    font-size: 22px;
+    color: #3596ED;
+    margin-bottom: 12px;
+}
+
+.list-item {
+    margin-bottom: 12px;
+    color: #535755;
+}
+
+.about-gym {
+    margin-top: 62px;
+    margin-bottom: 40px;
+    font-weight: 600;
+    font-size: 36px;
+    font-family: "Oswald";
+    line-height: 115%;
+    text-transform: uppercase;
+    color: #2c332f;
+}
+
+.decor-image-wrapper {
+    position: relative;
+}
+
+.decor-image-wrapper::before {
+    position: absolute;
+    content: "";
+    background: url(../images/decor2.svg) repeat-x;
+    top: 150px;
+    left: 0px;
+    z-index: 0;
+    width: 40%;
+    height: 48px;
+}
+
+.main-image,
+.video-gym {
+    position: relative;
+    max-width: 100%;
+}
+
+.play-button {
+    position: absolute;
+    top: 50%;
+    right: 50%;
+    -webkit-transform: translate(50%, -50%);
+        -ms-transform: translate(50%, -50%);
+            transform: translate(50%, -50%);
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+    width: 60px;
+    height: 60px;
+    background-color: #3596ED;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 1;
+}
+
+.decor-video-wrapper > .container {
+    position: relative;
+    z-index: 1;
+}
+
+.decor-video-wrapper {
+    position: relative;
+}
+
+.decor-video-wrapper::before {
+    position: absolute;
+    content: "";
+    background: url("../images/decor2.svg") repeat-x;
+    top: 58%;
+    right: 0;
+    z-index: 0;
+    width: 40%;
+    height: 48px;
+}
+
+.text-undervideo {
+    margin-top: 40px;
+    margin-bottom: 120px;
+    color: #535755;
+}
+
+@media (width <= 768px) {
+
+    .header {
+        margin-bottom: 40px;
+    }
+
+    .main-article-title {
+        font-size: 40px;
+    }
+
+    .text-undertitle-2 {
+        margin-bottom: 40px;
+    }
+
+    .article-title-group-training {
+        font-size: 32px;
+        margin-top: 30px;
+    }
+
+    .about-gym {
+        font-size: 32px;
+        margin-top: 10px;
+    }
+
+    .text-undervideo {
+        margin-bottom: 40px;
+    }
+
+    .play-button {
+        width: 50px;
+        height: 50px; 
+    }
+
+    .play-icon {
+        width: 18px;
+        height: 18px;   
+    }
+
+    .decor-image-wrapper::before {
+        display: none;
+    }
+}
+
+@media (width <= 576px) {
+
+    .main-article-title {
+        font-size: 32px;
+    }
+
+    .article-title-group-training {
+        font-size: 28px;
+    }
+
+    .about-gym {
+        font-size: 28px;
+    }
+    
+    .decor-video-wrapper::before {
+        display: none;
+    }
+}
